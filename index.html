@@ -77,7 +77,7 @@ select:focus,.qtyInput:focus,.formInput:focus{border-color:#1698ff}
 .cta h2{max-width:820px;margin:0 auto 15px;font-size:clamp(34px,5vw,53px);line-height:1.04}.cta p{max-width:770px;margin:0 auto;color:#a7afb9;line-height:1.6}
 .pills{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:22px 0}.pill{border:1px solid rgba(255,255,255,.15);padding:7px 11px;border-radius:999px;color:#cbd1d8;font-size:11px}
 
-.footer{background:#050609;color:#fff;padding:42px 0 18px}.footerGrid{display:grid;grid-template-columns:1fr auto;gap:70px}.footerBrandLogo{display:flex;align-items:center;gap:10px}.footerWater{font-size:22px;font-weight:900;letter-spacing:-.04em}.footerWater span{color:#1698ff}.contactList{display:flex;flex-direction:column;gap:6px;margin-top:17px;color:#9099a4;font-size:12px}.contactList a:hover{color:#fff}.socials{display:flex;gap:8px;margin-top:18px}.socials a{width:32px;height:32px;border:1px solid rgba(255,255,255,.14);border-radius:50%;display:grid;place-items:center;color:#dce1e6;font-weight:800}.socials a:hover{border-color:#1698ff;color:#1698ff}.footerLinks{display:grid;grid-template-columns:repeat(2,120px);gap:9px 18px;color:#9099a4;font-size:12px}.footerLinks a:hover{color:#fff}.copy{border-top:1px solid rgba(255,255,255,.08);margin-top:30px;padding-top:13px;color:#6f7882;font-size:10px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.footer{background:#050609;color:#fff;padding:42px 0 18px}.footerGrid{display:grid;grid-template-columns:1fr auto;gap:70px}.footerBrandLogo{display:flex;align-items:center;gap:10px}.footerWater{font-size:22px;font-weight:900;letter-spacing:-.04em}.footerWater span{color:#1698ff}.contactList{display:flex;flex-direction:column;gap:6px;margin-top:17px;color:#9099a4;font-size:12px}.contactList a:hover{color:#fff}.socials{display:flex;gap:8px;margin-top:18px}.socials a{width:32px;height:32px;border:1px solid rgba(255,255,255,.14);border-radius:50%;display:grid;place-items:center;color:#1698ff}.socials svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}.socials a:hover{border-color:#1698ff;color:#1698ff}.footerLinks{display:grid;grid-template-columns:repeat(2,120px);gap:9px 18px;color:#9099a4;font-size:12px}.footerLinks a:hover{color:#fff}.copy{border-top:1px solid rgba(255,255,255,.08);margin-top:30px;padding-top:13px;color:#6f7882;font-size:10px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
 
 .modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.72);z-index:100;align-items:center;justify-content:center;padding:18px}
 .modal.show{display:flex}.modalBox{width:min(620px,100%);background:#fff;border-radius:21px;padding:24px;position:relative;max-height:92vh;overflow:auto}
@@ -219,8 +219,8 @@ select:focus,.qtyInput:focus,.formInput:focus{border-color:#1698ff}
       <span id="footerHours"></span>
     </div>
     <div class="socials">
-      <a href="#" onclick="event.preventDefault();openSocial('instagram')" aria-label="Instagram">◎</a>
-      <a href="#" onclick="event.preventDefault();openSocial('facebook')" aria-label="Facebook">f</a>
+      <a href="https://www.instagram.com/waterprint.ua?lqvp=aWl2MXgyMGJwenFm" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+      <a id="socialPhone" href="tel:+380675086876" aria-label="Зателефонувати" title="Зателефонувати"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></a>
     </div>
    </div>
    <div>
@@ -495,6 +495,7 @@ function init(){
   setText("footerPhone",SITE.footerPhone);setText("footerEmail",SITE.footerEmail);setText("footerCity",SITE.footerCity);setText("footerHours",SITE.footerHours);
   document.getElementById("footerPhone").href="tel:"+String(SITE.footerPhone).replace(/[^0-9+]/g,"");
   document.getElementById("footerEmail").href="mailto:"+SITE.footerEmail;
+  document.getElementById("socialPhone").href=document.getElementById("footerPhone").href;
   setText("orderFormTitle",SITE.orderFormTitle);setText("orderFormSub",SITE.orderFormSub);setText("nameLabel",SITE.nameLabel);setText("phoneLabel",SITE.phoneLabel);setText("emailLabel",SITE.emailLabel);setText("cityLabel",SITE.cityLabel);setText("quantityLabel",SITE.quantityLabel);setText("paymentLabel",SITE.paymentLabel);setText("paymentNote",SITE.paymentNote);setText("submitOrder",SITE.submitOrder);
   setText("partnerFormTitle",SITE.partnerFormTitle);setText("partnerFormSub",SITE.partnerFormSub);setText("pNameLabel",SITE.pNameLabel);setText("pPhoneLabel",SITE.pPhoneLabel);setText("pEmailLabel",SITE.pEmailLabel);setText("pCompanyLabel",SITE.pCompanyLabel);setText("pMessageLabel",SITE.pMessageLabel);setText("submitPartner",SITE.submitPartner);
 
@@ -545,10 +546,6 @@ function goToSection(id){
 function openPortfolioDrive(){
   const url=SITE.portfolioDriveUrl;
   if(url && !url.includes("ТВОЙ_ID")) window.open(url,"_blank","noopener,noreferrer");
-}
-function openSocial(which){
-  const url=which==="instagram"?SITE.instagramUrl:SITE.facebookUrl;
-  if(url) window.open(url,"_blank","noopener,noreferrer");
 }
 function recalc(){
   const count=document.getElementById("count");
