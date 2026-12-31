@@ -668,7 +668,7 @@ async function loadRemoteConfig(){
     // Не показываем устаревшую HTML-версию. Сообщаем об ошибке подключения.
     if(done) return;
     done = true;
-    document.querySelector('.hero').insertAdjacentHTML('afterend','<p style="padding:24px;text-align:center">Не вдалося завантажити дані. Оновіть сторінку.</p>');
+    document.querySelector('.hero').insertAdjacentHTML('afterend','<p data-nosnippet style="padding:24px;text-align:center">Не вдалося завантажити дані. Оновіть сторінку.</p>');
   };
   early.onError = fail;
 
@@ -676,7 +676,7 @@ async function loadRemoteConfig(){
   setTimeout(()=>{
     if(done) return;
     done = true;
-    document.querySelector('.hero').insertAdjacentHTML('afterend','<p style="padding:24px;text-align:center">Не вдалося завантажити дані. Оновіть сторінку.</p>');
+    document.querySelector('.hero').insertAdjacentHTML('afterend','<p data-nosnippet style="padding:24px;text-align:center">Не вдалося завантажити дані. Оновіть сторінку.</p>');
   },15000);
 
   // Ответ мог прийти раньше, чем выполнился этот код.
