@@ -5,6 +5,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>WaterPrint — брендована вода</title>
+<meta name="description" content="Створюємо преміальну воду з твоєю унікальною етикеткою — потужний інструмент для впізнаваності бізнесу та враження гостей.">
+<link rel="canonical" href="https://waterprint.company/">
 <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://script.google.com">
@@ -117,12 +119,12 @@ select:focus,.qtyInput:focus,.formInput:focus{border-color:#1698ff}
 
 <header class="header">
  <div class="container nav">
-  <div class="logo" id="logo"></div>
+  <div class="logo" id="logo">Water<span>Print</span></div>
   <nav class="menu" id="mainMenu">
-   <a href="#" onclick="event.preventDefault();goToSection('about')" id="navAbout"></a>
-   <a href="#" onclick="event.preventDefault();goToSection('process')" id="navProcess"></a>
-   <a href="#" onclick="event.preventDefault();openPortfolioDrive()" id="navPortfolio"></a>
-   <a href="#" onclick="event.preventDefault();goToSection('order')" id="navOrder"></a>
+   <a href="#" onclick="event.preventDefault();goToSection('about')" id="navAbout">Про нас</a>
+   <a href="#" onclick="event.preventDefault();goToSection('process')" id="navProcess">Процес</a>
+   <a href="#" onclick="event.preventDefault();openPortfolioDrive()" id="navPortfolio">Приклади</a>
+   <a href="#" onclick="event.preventDefault();goToSection('order')" id="navOrder">Замовлення</a>
   </nav>
   <button class="burger" id="burger">☰</button>
  </div>
@@ -131,20 +133,20 @@ select:focus,.qtyInput:focus,.formInput:focus{border-color:#1698ff}
 <section class="hero">
  <div class="container heroGrid">
   <div>
-   <div class="badge" id="heroBadge"></div>
-   <h1 id="heroTitle"></h1>
-   <p class="lead" id="heroText"></p>
+   <div class="badge" id="heroBadge">ВОДА ПІД ВАШ БРЕНД</div>
+   <h1 id="heroTitle">Зроби так, щоб<br>твою пляшку<br><span>помічали.</span></h1>
+   <p class="lead" id="heroText">Створюємо преміальну воду з твоєю унікальною етикеткою — потужний інструмент для впізнаваності бізнесу та враження гостей.</p>
    <div class="actions">
-    <button class="btn primary" id="heroOrderBtn"></button>
-    <button class="btn ghost" id="heroMoreBtn"></button>
+    <button class="btn primary" id="heroOrderBtn">Створити замовлення →</button>
+    <button class="btn ghost" id="heroMoreBtn">Дізнатися більше</button>
    </div>
    <div class="stats">
-    <div class="stat"><b id="stat1Value"></b><small id="stat1Text"></small></div>
-    <div class="stat"><b id="stat2Value"></b><small id="stat2Text"></small></div>
-    <div class="stat"><b id="stat3Value"></b><small id="stat3Text"></small></div>
+    <div class="stat"><b id="stat1Value">100%</b><small id="stat1Text">Брендована етикетка</small></div>
+    <div class="stat"><b id="stat2Value">₴23.00</b><small id="stat2Text">Орієнтовно / пляшка</small></div>
+    <div class="stat"><b id="stat3Value">3 дні</b><small id="stat3Text">Старт виробництва</small></div>
    </div>
   </div>
-  <div class="heroVisual"><img class="heroImg" id="heroImage" alt="" decoding="async" fetchpriority="high"></div>
+  <div class="heroVisual"><img class="heroImg" id="heroImage" src="img1.webp" alt="Брендована вода WaterPrint" decoding="async" fetchpriority="high"></div>
  </div>
 </section>
 
@@ -666,7 +668,7 @@ async function loadRemoteConfig(){
     // Не показываем устаревшую HTML-версию. Сообщаем об ошибке подключения.
     if(done) return;
     done = true;
-    document.body.innerHTML = '<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;font-family:Arial,sans-serif;text-align:center;background:#fff;color:#111"><div><h2 style="margin:0 0 10px">WaterPrint</h2><p style="margin:0 0 16px">Не удалось загрузить актуальные настройки сайта.</p><button onclick="location.reload()" style="border:0;border-radius:12px;padding:12px 20px;background:#111;color:#fff;cursor:pointer">Обновить страницу</button></div></div>';
+    document.querySelector('.hero').insertAdjacentHTML('afterend','<p style="padding:24px;text-align:center">Не вдалося завантажити дані. Оновіть сторінку.</p>');
   };
   early.onError = fail;
 
@@ -674,7 +676,7 @@ async function loadRemoteConfig(){
   setTimeout(()=>{
     if(done) return;
     done = true;
-    document.body.innerHTML = '<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;font-family:Arial,sans-serif;text-align:center;background:#fff;color:#111"><div><h2 style="margin:0 0 10px">WaterPrint</h2><p style="margin:0 0 16px">Сайт загружается дольше обычного. Попробуйте обновить страницу.</p><button onclick="location.reload()" style="border:0;border-radius:12px;padding:12px 20px;background:#111;color:#fff;cursor:pointer">Обновить страницу</button></div></div>';
+    document.querySelector('.hero').insertAdjacentHTML('afterend','<p style="padding:24px;text-align:center">Не вдалося завантажити дані. Оновіть сторінку.</p>');
   },15000);
 
   // Ответ мог прийти раньше, чем выполнился этот код.
