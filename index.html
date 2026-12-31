@@ -171,9 +171,9 @@ select:focus,.qtyInput:focus,.formInput:focus{border-color:#1698ff}
    <h3 id="calcTitle"></h3>
    <p class="sub" id="calcSub"></p>
 
-   <div class="field"><label id="waterLabel"></label><select id="water"></select></div>
-   <div class="field"><label id="labelLabel"></label><select id="labelType"></select></div>
-   <div class="field"><label id="countLabel"></label>
+   <div class="field"><label id="waterLabel" for="water"></label><select id="water"></select></div>
+   <div class="field"><label id="labelLabel" for="labelType"></label><select id="labelType"></select></div>
+   <div class="field"><label id="countLabel" for="count"></label>
     <div class="qtyRow"><button type="button" id="minus">−</button><input class="qtyInput" id="count" type="number" min="10" step="1" value="10"><button type="button" id="plus">+</button></div>
    </div>
    <div class="total"><span id="totalText"></span><strong id="price"></strong></div>
@@ -249,12 +249,12 @@ select:focus,.qtyInput:focus,.formInput:focus{border-color:#1698ff}
   <form id="orderForm">
    <input type="hidden" name="form_type" value="order">
    <div class="formGrid">
-    <div class="formField"><label id="nameLabel"></label><input class="formInput" name="name" id="name" required></div>
-    <div class="formField"><label id="phoneLabel"></label><input class="formInput" name="phone" id="phone" required></div>
-    <div class="formField full"><label id="emailLabel"></label><input class="formInput" type="email" name="email" id="email" required></div>
-    <div class="formField"><label id="cityLabel"></label><input class="formInput" name="city" id="city"></div>
+    <div class="formField"><label id="nameLabel" for="name"></label><input class="formInput" name="name" id="name" required></div>
+    <div class="formField"><label id="phoneLabel" for="phone"></label><input class="formInput" name="phone" id="phone" required></div>
+    <div class="formField full"><label id="emailLabel" for="email"></label><input class="formInput" type="email" name="email" id="email" required></div>
+    <div class="formField"><label id="cityLabel" for="city"></label><input class="formInput" name="city" id="city"></div>
     <div class="formField">
-     <label id="quantityLabel"></label>
+     <label id="quantityLabel" for="formQuantity"></label>
      <input class="formInput" name="quantity" id="formQuantity" type="number" min="10" step="1" value="10" inputmode="numeric">
     </div>
     <div class="formField full">
@@ -283,11 +283,11 @@ select:focus,.qtyInput:focus,.formInput:focus{border-color:#1698ff}
   <form id="partnerForm">
    <input type="hidden" name="form_type" value="partner">
    <div class="formGrid">
-    <div class="formField"><label id="pNameLabel"></label><input class="formInput" name="name" required></div>
-    <div class="formField"><label id="pPhoneLabel"></label><input class="formInput" name="phone" required></div>
-    <div class="formField full"><label id="pEmailLabel"></label><input class="formInput" type="email" name="email" required></div>
-    <div class="formField full"><label id="pCompanyLabel"></label><input class="formInput" name="company"></div>
-    <div class="formField full"><label id="pMessageLabel"></label><textarea class="formInput" name="message" rows="4" style="height:auto;padding:12px"></textarea></div>
+    <div class="formField"><label id="pNameLabel" for="pName"></label><input id="pName" class="formInput" name="name" required></div>
+    <div class="formField"><label id="pPhoneLabel" for="pPhone"></label><input id="pPhone" class="formInput" name="phone" required></div>
+    <div class="formField full"><label id="pEmailLabel" for="pEmail"></label><input id="pEmail" class="formInput" type="email" name="email" required></div>
+    <div class="formField full"><label id="pCompanyLabel" for="pCompany"></label><input id="pCompany" class="formInput" name="company"></div>
+    <div class="formField full"><label id="pMessageLabel" for="pMessage"></label><textarea id="pMessage" class="formInput" name="message" rows="4" style="height:auto;padding:12px"></textarea></div>
    </div>
    <button class="btn primary" style="width:100%" type="submit" id="submitPartner"></button>
    <div class="success" id="partnerSuccess"></div>
